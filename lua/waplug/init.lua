@@ -47,7 +47,6 @@ local function get_selection()
    local s_end = vim.fn.getpos "v"
    local lines = vim.fn.getregion(s_start,s_end)
    return table.concat(lines, '\n')
-   -- return lines
 end
 
 function M.query_wa_higlight()
